@@ -1,12 +1,15 @@
-# Título do Projeto
+# FullDev Online
 
 `Análise e Desenvolvimento de Sistemas`
 
-`DISCIPLINA`
+`Desenvolvimento de Aplicação Web Front-End`
 
-`SEMESTRE`
+`Eixo 1 - Turma 08 - 2025/2`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto desenvolvido.
+A FullDev Online é a evolução da comunidade FullDev para uma plataforma social feita por e para desenvolvedores. 
+Seu primeiro passo será o Indicador de Cursos, um MVP que funciona como um espaço colaborativo onde devs avaliam e recomendam cursos, faculdades e plataformas de ensino.
+
+A proposta é criar uma base confiável e transparente, semelhante a um “ReclameAqui da educação em tecnologia”, ajudando iniciantes e profissionais a escolherem onde investir tempo e dinheiro. 
 
 ## Integrantes
 
