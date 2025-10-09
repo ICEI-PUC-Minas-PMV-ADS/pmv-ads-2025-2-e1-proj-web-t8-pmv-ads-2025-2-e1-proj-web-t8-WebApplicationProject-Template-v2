@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "Mereum": {
+    "fulldev": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -26,7 +26,9 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.scss"],
+            "styles": [
+              "src/styles.scss"
+            ],
             "server": "src/main.server.ts",
             "outputMode": "server",
             "ssr": {
@@ -61,10 +63,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "Mereum:build:production"
+              "buildTarget": "fulldev:build:production"
             },
             "development": {
-              "buildTarget": "Mereum:build:development"
+              "buildTarget": "fulldev:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -83,13 +85,15 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.scss"]
+            "styles": [
+              "src/styles.scss"
+            ]
           }
         }
       }
     }
   },
   "cli": {
-    "analytics": "0a7b82c8-269d-494f-ac24-dceeec6faf91"
+    "analytics": "94033913-5f1d-497b-ba2d-fab8ed18756e"
   }
 }
